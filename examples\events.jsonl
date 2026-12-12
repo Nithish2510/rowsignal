@@ -1,0 +1,3 @@
+{"event_id": 101, "kind": "page_view", "duration_ms": 84, "attributes": {"path": "/home"}}
+{"event_id": 102, "kind": "purchase", "duration_ms": 912, "attributes": {"currency": "INR", "items": 2}}
+{"event_id": 103, "kind": "page_view", "duration_ms": null, "attributes": {"path": "/pricing"}}
